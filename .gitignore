@@ -14,3 +14,4 @@ src/kaa/_kaa.cpp
 *.egg-info
 .idea
 /docs/_build
+/_build_version.py
